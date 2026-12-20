@@ -52,8 +52,8 @@ export interface EducationItem {
   year: string;
 }
 
-export const PORTRAIT_URL = '/assets/aistudio/amol-pandharpure_Photo_d902261f.jpg';
-export const RESUME_PDF_URL = '/assets/aistudio/Amol_Pandharpure_Resume1_a3edd8d1.pdf';
+export const PORTRAIT_URL = `${import.meta.env.BASE_URL}assets/aistudio/amol-pandharpure_Photo_d902261f.jpg`;
+export const RESUME_PDF_URL = `${import.meta.env.BASE_URL}assets/aistudio/Amol_Pandharpure_Resume1_a3edd8d1.pdf`;
 
 export const PROFILE = {
   monogram: 'AP',
